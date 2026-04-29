@@ -1,0 +1,12 @@
+{
+  "何国栋": {
+    "age": "25",
+    "medical_history": "头痛",
+    "allergies": "没有"
+  },
+  "张三": {
+    "age": "16",
+    "medical_history": "小儿麻痹",
+    "allergies": "鸡蛋"
+  }
+}
